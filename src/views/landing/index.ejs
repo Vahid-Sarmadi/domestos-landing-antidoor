@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" dir="rtl">
+  <head>
+    <title>دامستوس، میکروب‌زدای قوی!</title>
+
+    <%- include('partials/meta.ejs'); %> <%- include('partials/link.ejs'); %>
+    <%- include('partials/style.ejs'); %> <%- include('partials/ga.ejs'); %>
+    <style>
+      #section-1 {
+        background-image: url("<%=domainURL%>/images/section1-bg.png?ver=<%=version%>");
+      }
+
+      .product-info {
+        background-image: url("<%=domainURL%>/images/product-info.png?ver=<%=version%>");
+        background-size: 65%;
+        background-position: center 25%;
+      }
+
+      .navbar {
+        position: absolute;
+        border-bottom-left-radius: 100% 150px;
+        border-bottom-right-radius: 100% 150px;
+        width: 100%;
+        left: 0%;
+      }
+      .curv {
+        position: relative;
+        z-index: 30;
+        border-top-left-radius: 100% 160px;
+        border-top-right-radius: 100% 160px;
+        width: 100%;
+        left: 0%;
+        background-color: white;
+        height: 80px;
+        margin-top: -80px;
+      }
+      .product-box.active {
+        border: 1px solid #da2027;
+        box-shadow: 0px 3px 6px 0px #da20274d;
+      }
+
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .scrollbar-hide {
+        -ms-overflow-style: none; /* IE and Edge */
+        scrollbar-width: none; /* Firefox */
+      }
+
+      @media (max-width: 768px) {
+        .curv {
+          position: relative;
+          z-index: 30;
+          border-top-left-radius: 100% 100px;
+          border-top-right-radius: 100% 100px;
+          width: 100%;
+          left: 0%;
+          background-color: white;
+          height: 50px;
+          margin-top: -49px;
+        }
+
+        .navbar {
+          position: absolute;
+          border-bottom-left-radius: 100% 100px;
+          border-bottom-right-radius: 100% 100px;
+          width: 100%;
+          left: 0%;
+        }
+
+        #section-1 {
+          background-image: url("<%=domainURL%>/images/section1-bg-mobile.png?ver=<%=version%>");
+        }
+        .product-info {
+          background-image: url("<%=domainURL%>/images/product-info-mobile.png?ver=<%=version%>");
+          background-size: 65%;
+          background-position: center 25%;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white font-yekanBakh w-full overflow-x-hidden">
+    <nav class="relative bg-[#0A1647] shadow-lg px-5 navbar">
+      <div class="container mx-auto flex justify-center items-center">
+        <div class="text-xl font-bold">
+          <a
+            href="/"
+            onclick="this.href += window.location.search"
+            class="text-blue-600 hover:text-blue-800"
+          >
+            <img
+              src="<%=domainURL%>/images/nav-logo.png?ver=<%=version%>"
+              alt="logo"
+              height="77"
+              width="77"
+              class="h-20 w-auto"
+            />
+          </a>
+        </div>
+      </div>
+    </nav>
+    <main class="">
+      <!-- Banner Section -->
+      <section
+        id="section-1"
+        class="bg-no-repeat bg-contain w-full aspect-[440/1120] md:aspect-[1440/806]"
+      ></section>
+      <section
+        id="section-2"
+        class="relative z-10 bg-no-repeat bg-contain w-full text-center bg-center px-10 pb-16 md:pb-28"
+        style="
+          background-image: radial-gradient(
+            76.32% 72.97% at 50% 100%,
+            #a2acf8 0%,
+            #ffffff 100%
+          );
+          background-size: 100% 100%;
+        "
+      >
+        <img
+          class="m-auto md:hidden my-12"
+          src="<%=domainURL%>/images/product-info-mobile.png?ver=<%=version%>"
+          alt="product-info"
+        />
+        <img
+          class="xl:max-w-5xl m-auto hidden md:block"
+          src="<%=domainURL%>/images/product-info.png?ver=<%=version%>"
+          alt="product-info"
+        />
+        <!-- <div
+          class="product-info absolute inset-0 bg-no-repeat bg-contain bg-center"
+        ></div> -->
+      </section>
+      <div class="curv"></div>
+      <!-- Second Section -->
+      <section
+        id="section-3"
+        class="relative flex flex-col z-20 justify-start items-center w-full text-center pb-40"
+        style="
+          /* position: absolute;
+          width: 150%;
+          left: -25%;
+          border-top-left-radius: 50% 250px;
+          border-top-right-radius: 50% 250px; */
+          background-image: radial-gradient(
+            76.32% 72.97% at 50% 100%,
+            #a2acf8 0%,
+            #ffffff 100%
+          );
+          background-size: 100% 100%;
+        "
+      >
+        <!--            <p class="w-full text-center text-[#3F4A46] font-bold text-[1rem] sm:text-[1.6rem] md:text-[2.3rem] lg:text-[2.9rem] xl:text-[3.5rem] tracking-tighter pt-8 sm:pt-11 md:pt-15 lg:pt-20 xl:pt-24 clear-both">بازی کن،</p>-->
+        <div class="flex flex-col px-2">
+          <p
+            class="w-full text-center text-[#333] font-bold text-2xl lg:text-3xl tracking-tighter pt-1 xl:pt-3"
+          >
+            مایع غلیظ سفیدکننده سطوح خانگی دامستوس
+          </p>
+          <p class="w-full text-center text-[#333] mt-6 text-lg pt-1 px-2">
+            علاوه بر سفیدکنندگی، میکروب‌زدایی و غلظت بالا با رایحه خاص خود و
+            دارا بودن فناوری Active Freshness در رفع<br />
+            بوهای نامطبوع به طور موثری عمی می‌کند.
+          </p>
+        </div>
+        <div
+          class="w-full flex justify-center items-center py-5 aspect-[1440/350] bg-no-repeat px-2"
+          style="
+            background-image: url(<%=domainURL%>/images/section3-bg.png?ver=<%=version%>);
+            background-size: contain;
+            background-position: center;
+          "
+        >
+          <img
+            class="w-full max-w-3xl"
+            src="<%=domainURL%>/images/section3-video.png?ver=<%=version%>"
+          />
+        </div>
+        <div class="flex flex-col max-w-4xl mt-4">
+          <p
+            class="w-full text-center text-[#333] font-bold text-2xl lg:text-3xl tracking-tighter pt-1 xl:pt-3"
+          >
+            موارد مصرف
+          </p>
+          <p
+            class="w-full text-center text-[#333] mt-4 md:mt-6 text-lg pt-1 px-2"
+          >
+            ترکیب قوی این محصول باعث ایجاد محیطی کاملا ضدعفونی شده می‌گردد، به
+            طوری که عملکرد محصول حتی پس از شستشو، با ایجاد پوشش حداکثری روی سطح
+            تداوم می‌یابد. این محصول همچنین قدرت بالایی در کنترل بوهای نامطبوع
+            دارد.
+          </p>
+        </div>
+
+        <div
+          class="flex gap-2 mt-6 px-6 w-full max-w-5xl overflow-x-auto md:overflow-hidden snap-x snap-mandatory scrollbar-hide"
+          style="scroll-behavior: smooth; -webkit-overflow-scrolling: touch"
+        >
+          <div
+            class="flex flex-col gap-1 shadow-sm border border-[#C9D5E3] rounded-md bg-white p-6 text-right min-w-[65vw] md:min-w-0 md:flex-1 snap-center"
+          >
+            <p class="text-lg font-normal">آشپزخانه</p>
+            <div class="w-1/2 border-b border-b-[#A8C0E6] mb-2"></div>
+            <ul
+              class="text-sm text-[#34566F] [line-height:1.7rem]"
+              style="list-style: disc; list-style-position: inside"
+            >
+              <li>
+                مقدار مناسبی از محصول را روی سینک یا دیگر سطوح آشپزخانه ریخته و
+                سپس در صورت لزوم با یک برس آن را به حالت کف درآورید. بعد از ۵
+                دقیقه سطح مورد نظر را با آب بشویید.
+              </li>
+              <li>
+                مقداری از محصول را به صورت مستقیم روی ظروف یا تخته آشپزخانه
+                ریخته و سپس با آب بشویید.
+              </li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-col gap-1 shadow-sm border border-[#C9D5E3] rounded-md bg-white p-6 text-right min-w-[65vw] md:min-w-0 md:flex-1 snap-center"
+          >
+            <p class="text-lg font-normal">لباسشویی</p>
+            <div class="w-1/2 border-b border-b-[#A8C0E6] mb-2"></div>
+            <ul
+              class="text-sm text-[#34566F] [line-height:1.7rem]"
+              style="list-style: disc; list-style-position: inside"
+            >
+              <li>
+                دستمال و لباس سفید: برای پاک کردن لکه‌ها و سفید کردن، یک پیمانه
+                (۴۰ میلی لیتر) از محصول را با آب ولرم مخلوط کرده و لباس‌ها را
+                برای ۴۵ دقیقه در آن خیساند و سپس آبکشی کنید.
+              </li>
+              <li>
+                برای استفاده در ماشین لباسشویی جهت شستشوی لباس‌های سفید، ۵ دقیقه
+                پس از اضافه کردن مواد شوینده معمولی، نصف لیوان (۱۲/۵ میلی لیتر)
+                از محصول را اضافه کنید.
+              </li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-col gap-1 shadow-sm border border-[#C9D5E3] rounded-md bg-white p-6 text-right min-w-[65vw] md:min-w-0 md:flex-1 snap-center"
+          >
+            <p class="text-lg font-normal">سرویس‌های بهداشتی</p>
+            <div class="w-1/2 border-b border-b-[#A8C0E6] mb-2"></div>
+            <ul
+              class="text-sm text-[#34566F] [line-height:1.7rem]"
+              style="list-style: disc; list-style-position: inside"
+            >
+              <li>
+                محصول را به طور مستقیم در زیر لبه توالت و روی کاسه توالت ریخته،
+                برای از بین بردن میکروب‌ها و پاک کردن لکه‌ها بهتر است به مدت یک
+                ساعت صبر کنید.
+              </li>
+              <li>
+                برای استفاده روی دیگر سطوح موجود در سرویس بهداشتی مانند شیرآلات،
+                کف (زمین)، دیوارها و وان حمام محصول را مستقیما روی بخش مورد نظر
+                ریخته و بعد از ۵ دقیقه با آب بشویید.
+              </li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-1 flex-col gap-1 shadow-sm border border-[#C9D5E3] rounded-md bg-white p-6 text-right min-w-[65vw] md:min-w-0 md:flex-1 snap-center"
+          >
+            <p class="text-lg font-normal">کف زمین، دیوارها و سطوح بزرگ</p>
+            <div class="w-1/2 border-b border-b-[#A8C0E6] mb-2"></div>
+            <ul
+              class="text-sm text-[#34566F] [line-height:1.7rem]"
+              style="list-style: disc; list-style-position: inside"
+            >
+              <li>
+                ۴۰ پیمانه (۶۰ میلی لیتر) از محصول را با ۱ لیتر آب مخلوط کرده و
+                زمین‌ها، دیوارها و سایر سطوح بزرگ را با آن پاک کنید.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Section -->
+      <div class="curv"></div>
+      <!-- Second Section -->
+      <section
+        id="section-4"
+        class="relative bg-white flex flex-col z-20 justify-start items-center w-full text-center pb-40"
+      >
+        <div class="container flex gap-20 justify-center items-center">
+          <div
+            class="flex flex-col gap-1 justify-start items-start px-10 md:px-20"
+          >
+            <p
+              class="w-full text-right text-[#333] font-bold text-2xl lg:text-3xl tracking-tighter pt-1 xl:pt-3"
+            >
+              خرید
+            </p>
+            <p class="border-b text-right border-b-gray-400 text-[#333] pb-6">
+              مایع غلیظ سفیدکننده سطوح خانگی دامستوس
+            </p>
+            <ul
+              class="text-sm text-[#34566F] [line-height:1.7rem] text-right mt-2"
+              style="list-style: disc; list-style-position: inside"
+            >
+              <li>سفیدکننده غلیظ و قدرتمند</li>
+              <li>تکنولوژی از بین برنده بوهای نامطبوع</li>
+            </ul>
+            <img
+              class="w-auto h-8 mt-3"
+              src="<%=domainURL%>/images/label.png?ver=<%=version%>"
+            />
+            <img
+              class="w-full max-w-[350px] md:hidden"
+              src="<%=domainURL%>/images/product-img-mobile.png?ver=<%=version%>"
+            />
+            <div
+              class="flex justify-center items-center gap-2 mt-4 mx-auto md:mx-0"
+            >
+              <div
+                class="product-box flex items-center bg-gray-300 rounded-xl border border-gray-300 hover:border-[#DA2027] px-3 py-2 cursor-pointer max-w-20 h-20"
+                data-link="https://okala.ir/brand/domestos"
+              >
+                <img
+                  class="w-auto h-auto"
+                  src="<%=domainURL%>/images/okala.png?ver=<%=version%>"
+                />
+              </div>
+              <div
+                class="product-box flex items-center bg-gray-300 rounded-xl border border-gray-300 hover:border-[#DA2027] px-3 py-2 cursor-pointer max-w-20 h-20"
+                data-link="https://snapp.ir/brand/domestos"
+              >
+                <img
+                  class="w-auto h-auto"
+                  src="<%=domainURL%>/images/snapp-logo.png?ver=<%=version%>"
+                />
+              </div>
+              <div
+                class="product-box flex items-center bg-gray-300 rounded-xl border border-gray-300 hover:border-[#DA2027] px-3 py-2 cursor-pointer max-w-20 h-20"
+                data-link="https://digikala.com/brand/domestos"
+              >
+                <img
+                  class="w-auto h-auto"
+                  src="<%=domainURL%>/images/digi.png?ver=<%=version%>"
+                />
+              </div>
+            </div>
+            <button
+              id="cta"
+              class="cta bg-[#DA2027] rounded-lg text-md text-white px-12 py-2 mx-auto md:mx-0 mt-4"
+            >
+              خرید کنید
+            </button>
+          </div>
+          <img
+            class="w-full max-w-[350px] hidden md:block"
+            src="<%=domainURL%>/images/product-img.png?ver=<%=version%>"
+          />
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="flex justify-center items-center w-full bg-[#0A1647] rounded-t-[60px] md:rounded-t-[100px]"
+    >
+      <a
+        href="/"
+        onclick="this.href += window.location.search"
+        class="text-blue-600 hover:text-blue-800 my-6"
+      >
+        <img
+          src="<%=domainURL%>/images/nav-logo.png?ver=<%=version%>"
+          alt="logo"
+          class="h-20 md:h-32 w-auto"
+        />
+      </a>
+    </footer>
+
+    <!-- (Optional) Additional Scripts -->
+    <script src="<%=domainURL%>/js/jquery.min.js?ver=<%=version%>"></script>
+    <script type="text/javascript">
+      $(document).on("click", 'a[href^="#"]', function (event) {
+        event.preventDefault();
+
+        $("html, body").animate(
+          {
+            scrollTop: $($.attr(this, "href")).offset().top,
+          },
+          500,
+        );
+      });
+      $(".product-box").on("click", function () {
+        $(".product-box").removeClass("active");
+        $(this).addClass("active");
+      });
+
+      $("#cta").on("click", function () {
+        window.open($(".product-box.active").data("link"), "_blank");
+      });
+    </script>
+  </body>
+</html>
